@@ -1,4 +1,4 @@
-[Lab 1-2 Google Doc](https://docs.google.com/document/d/1eyK1CZclYLtrbAlVKRmIRQYSwXTv4rGSFB71b87YkJQ/edit?usp=sharing)
+[Lab 2-1 Google Doc](https://docs.google.com/document/d/1eyK1CZclYLtrbAlVKRmIRQYSwXTv4rGSFB71b87YkJQ/edit?usp=sharing)
 
 * Started with Packet Tracer and connected network devices and cables
 * Useful commands:
