@@ -1,7 +1,7 @@
 * Used Wireshark to ping google and analyze MAC Addresses. Learn about layer 2 and ARP
 * Useful Commands:
 > * ping
-* Ran into no problems
+* Couldn't complete the second part of the lab without screenshots from my partner.
 
 ## Consider
 * What is ARP?
