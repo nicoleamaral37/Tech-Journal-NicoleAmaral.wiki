@@ -1,10 +1,12 @@
 * Practice static routing and subnetting 
 * Useful Commands:
-> * Static Routing
+> * Static Routing:
 > 1. Click on router > config > static
 > 2. Network - the network (place) you are trying to reach
 > 3. Mask - subnet mask
 > 4. Next hop - next router you reach after your default gateway 
+
+> * Edge Routers - Routers located at the boundaries of a network that distribute packets across multiple networks. Usually used between WAN and internet.
 
 * No troubleshooting needed
 
