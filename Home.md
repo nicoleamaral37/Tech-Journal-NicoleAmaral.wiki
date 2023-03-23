@@ -1,3 +1,3 @@
 # Nicole's Tech Journal
 ## Course Journals
-* [[SYS150]]
+* [[NET150]]
