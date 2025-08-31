@@ -3,10 +3,27 @@
 In this lab, we configured a pfSense firewall to our personal student LAN's, and then configured a win10 system that is connected to the internet.
 ***
 ## Lab Notes
-### Assigning Interfaces
-### Set Interfcae IP Address
- 
-***
+### Cable Interfaces
+- While looking at your VM summary page for the firewall, click on hardware > Network Device (net0/net1).
+- net0 will be set to our WAN, net1 will be set to our LAN
+![Network Devices](<img width="1143" height="445" alt="image" src="https://github.com/user-attachments/assets/09a1bc07-75a4-4c75-bc18-2fe40958f678" />)
+- After powering our firewall on, it will show incorrect information that we will fix in the next section.
+### Assign Interfaces
+We will now set our interfaces to the correct ones, pfSense assumes that the first interface is our LAN, when it is actually our WAN
+- Select 1 > insure that the MAC addresses displayed line up with your WAN for em0 and LAN for em1 > do not config VLANS > assign em0 to WAN > assign em1 to LAN > skip optional interface.
+![Firewall Menu](<img width="1029" height="413" alt="image" src="https://github.com/user-attachments/assets/6518c1a1-9489-478d-8127-6db0152afab8" />)
+### Set Interface IP Address
+First we will set up our WAN's IP
+- Select 2 > select 1 > pick WAN > do not use DHCP as IPv4 address > select /24 subnet mask > upsteam gateway is 10.0.17.2 > use 10.0.17.2 as IPv4 name sever, too > no IPv6 DHCP or HTTP for GUI.
+Now we will set up out LAN's IP
+- Select 2 > select 1 > do not use DHCP as IPv4 address > the LAN IP is 10.0.5.2 > select /24 subnet mask > no upstream gateway > no DHCP > no ipv6 > no LAN DHCP server > no HTTP.
+### Set Hostname/Computer Name on our Workstation
+- Open our wks, login with champuser creds > open file explorer > right click "This PC" > properties > change settings > change (next to rename this computer) > rename to wks01-Nicole
+- You'll want to make sure this worked with whoami and hostname commands.
+### Firewall (fw01) GUI Config
+- Access pfSense homepage by typing your LAN's IP (10.0.5.2) into a browser on wks > login is default pfSense password >
+
+*** 
 ## Troubleshooting
 Left wks01 ideling on pfsense login page, firewall would log an authentication error for user admin from 10.0.5.37 when I tried to login with porrect credentials. Ctrl+c on the firewall fixed it. 
 ***
