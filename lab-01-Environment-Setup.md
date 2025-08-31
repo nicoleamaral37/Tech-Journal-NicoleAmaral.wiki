@@ -21,7 +21,9 @@ Now we will set up out LAN's IP
 - Open our wks, login with champuser creds > open file explorer > right click "This PC" > properties > change settings > change (next to rename this computer) > rename to wks01-Nicole
 - You'll want to make sure this worked with whoami and hostname commands.
 ### Firewall (fw01) GUI Config
-- Access pfSense homepage by typing your LAN's IP (10.0.5.2) into a browser on wks > login is default pfSense password >
+- Access pfSense homepage by typing your LAN's IP (10.0.5.2) into a browser on wks > login is default pfSense password > skip wizard and leave settings unchecked to override DNS server on WAN.
+- System wizard info to fill out - hostname: fw1-nicole > domain: nicole.local > primary DNS: 8.8.8.8 > secondary DNS: 1.1.1.1 (cloudflare)
+- Configure WAN interface
 
 *** 
 ## Troubleshooting
