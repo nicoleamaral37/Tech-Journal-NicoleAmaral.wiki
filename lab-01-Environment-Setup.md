@@ -24,6 +24,7 @@ Now we will set up out LAN's IP
 - Access pfSense homepage by typing your LAN's IP (10.0.5.2) into a browser on wks > login is default pfSense password > skip wizard and leave settings unchecked to override DNS server on WAN.
 - System wizard info to fill out - hostname: fw1-nicole > domain: nicole.local > primary DNS: 8.8.8.8 > secondary DNS: 1.1.1.1 (cloudflare)
 - Configure WAN interface
+- Set root password - System > user manager
 
 *** 
 ## Troubleshooting
