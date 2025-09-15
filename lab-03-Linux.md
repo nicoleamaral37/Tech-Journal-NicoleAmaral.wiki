@@ -15,11 +15,6 @@ I was stuck on setting up my network adaptors with nmtui. I would fill out the n
 
 Wks01 was blocking pings and ssh from dhcp01, go into Window’s firewall on WKS01 Windows defender firewall advanced > windows defender firewall properties > domain profile > inbound connections > allow
 ## New Technical Terms / Lab Steps
-What is DHCP? -
-
-Linux Kernel -
-
-How does SSH work? -
 
 ### Linux Commands
 touch - Create an empty file
