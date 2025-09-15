@@ -23,9 +23,13 @@ How does SSH work? -
 
 ### Linux Commands
 touch - Create an empty file
+
 cat - See contents of file
+
 pwd - Show current working dir
+
 chmod - Change file permissions
+
 man <cmd name> - Manual page for specified command 
 
 
