@@ -9,7 +9,8 @@ On Server Manager:
 2. Click new DHCP side tab, fs01 should be there
 3. Right click on fs01 > DHCP Manager
 4. fs01 > Right click on IPv4 > new scope
-5 Complete config for wizard
+5. Complete config for wizard
+6. Make sure default gateway is configured
 
 On wks01:
 1. get rid of that temp static IP address, 
