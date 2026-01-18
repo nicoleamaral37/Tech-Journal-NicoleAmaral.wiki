@@ -51,13 +51,12 @@ more secure” - Engebretson
 
 
 2. Scanning
-  * Scan for live hosts while trying to identify potential vulnerabilities
-  *
+   * Scan for live hosts while trying to identify potential vulnerabilities
 
 3. Exploitation
-  * Attempt to exploit the vulnerabilities found during scanning
+   * Attempt to exploit the vulnerabilities found during scanning
 
 4. Post-Exploitation & Maintaining Access
-  * Maintain persistence, pivot, escalate privileges
+   * Maintain persistence, pivot, escalate privileges
 
 5. Reporting
