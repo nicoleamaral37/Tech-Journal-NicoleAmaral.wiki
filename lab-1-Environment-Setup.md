@@ -19,9 +19,14 @@ When I was trying to check the first three hops of the route, I kept getting an 
 # Further Research
 
 ### What is lusrmgr.msc?
-Local User Manager is a microsoft management console allowing you to see and edit all users along with whatever permissions they have. Different from user accounts in control panel since it gives you more much more information. In this lab, we used it to create a local account for WKS01 with administrator membership.
+Local User Manager is a microsoft management console allowing you to see and edit all users and groups along with whatever permissions they have. Different from user accounts in control panel since it gives you more much more information. In this lab, we used it to create a local account for WKS01 with administrator membership.
 
-### What is the history of sconfig?
+<img width="494" height="318" alt="image" src="https://github.com/user-attachments/assets/88dd48ae-02f7-4520-8a04-d43cad6f33f9" />
 
-### When is the alternate DNS used?
 
+### What is Windows Server Core and SConfig?
+Server configuration came out with Windows Server 2008 R2 Core, a simplistic menu interface for an extremely light-weight version of Windows Server. ([Pronichkin](https://pronichkin.com/SConfig.html)). Windows Server Core
+has no GUI and completely relies on both SConfig and PowerShell. It is also lacking quite a few of default roles and features that Windows Server has. And of course, it takes up a minimal amount of computing space
+
+### When is the alternate/secondary DNS used?
+Incase the primary DNS server is unreachable, there is a backup making your server still reachable. Good idea for critical infrastructure or if there is any money involved.
