@@ -2,7 +2,7 @@
 
 On the PfSense web GUI: Services > SNMP
 
-<img width="879" height="668" alt="image" src="https://github.com/user-attachments/assets/b290b3ac-4048-4489-96c5-95f0a3b7b27d" />
+<img width="880" height="664" alt="image" src="https://github.com/user-attachments/assets/da3a3225-2fb2-43b6-b5f2-188885abc30f" />
 
 Restart the server
 
