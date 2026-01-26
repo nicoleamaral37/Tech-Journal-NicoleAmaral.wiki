@@ -10,3 +10,7 @@ Restart the server
 
 ### Installing nslookup on Linux
 sudo dnf install bind-utils -y
+
+###T Troubleshooting
+
+I forgot to add nicole.local to the search domain in nmtui. Then restart with 'sudo systemctl restart NetworkManager'
