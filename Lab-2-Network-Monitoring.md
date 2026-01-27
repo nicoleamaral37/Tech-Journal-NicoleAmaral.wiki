@@ -1,8 +1,9 @@
+## Lab Notes
 ### Enabling SNMP in PfSense
 
 On the PfSense web GUI: Services > SNMP
 
-<img width="880" height="664" alt="image" src="https://github.com/user-attachments/assets/da3a3225-2fb2-43b6-b5f2-188885abc30f" />
+<img width="551" height="443" alt="image" src="https://github.com/user-attachments/assets/da3a3225-2fb2-43b6-b5f2-188885abc30f" />
 
 Restart the server
 
@@ -36,9 +37,29 @@ Start-Service sshd
 Set-Service -Name sshd -StartupType 'Automatic'
 
 
+***
 
-### Troubleshooting
+
+## Troubleshooting
 
 I forgot to add nicole.local to the search domain in nmtui. Then restart with 'sudo systemctl restart NetworkManager'
 
 When I was trying to enable remote event log management through ssh on ad01, I forgot to open a powershell instance and I kept having errors
+
+
+***
+
+## Further Research
+
+_Breakdown of 'snmpwalk -Os -c SYS265 -v2c web01-nicole system'_
+
+_How does the snmpd.conf file we wrote work?_
+
+<img width="711" height="131" alt="image" src="https://github.com/user-attachments/assets/4c3b36ef-0a74-4acf-88d3-f08aff54430f" />
+
+
+
+_TCPdump_
+
+It is a command line packet analyzer, like wireshark w/o the GUI.
+
