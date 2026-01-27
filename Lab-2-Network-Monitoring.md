@@ -27,6 +27,18 @@ On ad01: Install-WindowsFeature SNMP-Service -IncludeAllSubFeature -Verbose
 
 on the dashboard: manage > Add Roles and Features > select ad01 as server > find SNMP Service on the features tab > install
 
+### Installing SNMP-tools Remote Admin
+on the dashboard: manage > Add Roles and Features > select mgmt01 as server > find remote server admin tools  in features > select SNMP Tools > install
+
+### Installing OpenSSH on ad01 (Windows Server Core)
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+
+
+
 ### Troubleshooting
 
 I forgot to add nicole.local to the search domain in nmtui. Then restart with 'sudo systemctl restart NetworkManager'
+
+When I was trying to enable remote event log management through ssh on ad01, I forgot to open a powershell instance and I kept having errors
