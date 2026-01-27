@@ -11,6 +11,14 @@ Restart the server
 ### Installing nslookup on Linux
 sudo dnf install bind-utils -y
 
+### snmpd.conf
+in /etc/snmp/snmpd.conf (after moving original .conf to a bak, snmp.conf should be blank)
+<img width="525" height="70" alt="image" src="https://github.com/user-attachments/assets/b1cc8a03-59e8-471a-bb46-2a23ea593224" />
+
+sudo systemctl enable snmpd && systemctl start snmpd
+sudo firewall-cmd --add-service=snmp --permanent
+sudo firewall-cmd --reload
+
 ###T Troubleshooting
 
 I forgot to add nicole.local to the search domain in nmtui. Then restart with 'sudo systemctl restart NetworkManager'
