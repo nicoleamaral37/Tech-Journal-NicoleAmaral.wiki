@@ -20,8 +20,13 @@ sudo firewall-cmd --add-service=snmp --permanent
 sudo firewall-cmd --reload
 
 ### Installing SNMP on windows server
-on the dashboard: manage > Add Roles and Features
 
-###T Troubleshooting
+On ad01: Install-WindowsFeature SNMP-Service -IncludeAllSubFeature -Verbose
+
+-OR-
+
+on the dashboard: manage > Add Roles and Features > select ad01 as server > find SNMP Service on the features tab > install
+
+### Troubleshooting
 
 I forgot to add nicole.local to the search domain in nmtui. Then restart with 'sudo systemctl restart NetworkManager'
