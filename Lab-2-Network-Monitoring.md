@@ -19,6 +19,9 @@ sudo systemctl enable snmpd && systemctl start snmpd
 sudo firewall-cmd --add-service=snmp --permanent
 sudo firewall-cmd --reload
 
+### Installing SNMP on windows server
+on the dashboard: manage > Add Roles and Features
+
 ###T Troubleshooting
 
 I forgot to add nicole.local to the search domain in nmtui. Then restart with 'sudo systemctl restart NetworkManager'
