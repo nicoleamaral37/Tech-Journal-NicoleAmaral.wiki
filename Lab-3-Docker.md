@@ -1,3 +1,6 @@
+## Docs
+[How To Install and Use Docker on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+
 ## How to create a super user Ubuntu 24.04 LTS
 
     sudo adduser <name> sudo
@@ -22,6 +25,7 @@ shows docker compose version
 
     docker run --rm  archlinux:latest /bin/echo "blah"
 Runs container based on the archlinux image, prints "blah", then terminates. 
+
 
 ### Docker Flags
 
