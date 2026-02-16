@@ -40,8 +40,6 @@ docker --version
 docker compose version
 ```
 
-**Important:** After adding yourself to the docker group, log out and log back in for the changes to take effect.
-
 ---
 
 ## Step 2: Install Vaultwarden with PostgreSQL
