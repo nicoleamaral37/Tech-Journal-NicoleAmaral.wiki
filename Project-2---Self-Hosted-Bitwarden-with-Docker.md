@@ -197,14 +197,13 @@ tailscale ip -4
 
 This will show your Tailscale IP address: `100.x.x.x`
 
-### Enable MagicDNS and HTTPS certificates
+### Enable MagicDNS
 
-Bitwarden requires HTTPS, and MagicDNS is just so we don't have to use our servers hostname
+ MagicDNS is just so we don't have to use our servers hostname
 
-#### Enable MagicDNS and HTTPS:
+#### Enable MagicDNS
 1. Go to https://login.tailscale.com/admin/dns
 2. Turn "MagicDNS" on
-3. Turn "HTTPS Certificates" on
 
 <img width="746" height="302" alt="image" src="https://github.com/user-attachments/assets/5e19a1ac-5c08-4e6a-ac07-559c3852bcd2" />
 
