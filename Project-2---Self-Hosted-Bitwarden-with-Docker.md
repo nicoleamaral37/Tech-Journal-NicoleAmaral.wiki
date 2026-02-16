@@ -142,6 +142,20 @@ nbws.tail6ac763.ts.net {
 }
 ```
 
+### Sources
+
+Docker Compose: https://docs.docker.com/compose/
+
+Vaultwarden: https://github.com/dani-garcia/vaultwarden/wiki
+
+Caddy: https://caddyserver.com/docs/
+
+PostgreSQL image: https://hub.docker.com/_/postgres
+
+Caddy image: https://hub.docker.com/_/caddy
+
+Vaultwarden image: https://hub.docker.com/r/vaultwarden/server
+
 ### Create database directories
 
 ```bash
