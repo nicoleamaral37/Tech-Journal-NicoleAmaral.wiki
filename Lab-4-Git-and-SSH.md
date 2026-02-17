@@ -9,3 +9,9 @@
 
     git config --global user.name "<name>"
     git config --global user.email "<email>"
+
+### Change from HTTPS to SSH
+
+````
+git remote set-url origin git@github.com:nicoleamaral37/Tech-Journal-NicoleAmaral.git
+````
