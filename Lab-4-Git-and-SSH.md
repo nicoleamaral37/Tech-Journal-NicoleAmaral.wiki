@@ -15,3 +15,7 @@
 ````
 git remote set-url origin git@github.com:nicoleamaral37/Tech-Journal-NicoleAmaral.git
 ````
+
+## Troubleshooting
+
+I struggled with finding the right path for my secure-ssh script
