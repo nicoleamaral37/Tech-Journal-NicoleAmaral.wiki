@@ -2,9 +2,10 @@
 [How To Install and Use Docker on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
 
 ## How to create a super user Ubuntu 24.04 LTS
-
-    sudo adduser <name> sudo
-
+````
+sudo adduser <name> 
+sudo usermod -aG sudo <name>
+````
 ## Setting IP address Via Netplan
 
 [Tutorial](https://linuxconfig.org/setting-a-static-ip-address-in-ubuntu-24-04-via-the-command-line)
