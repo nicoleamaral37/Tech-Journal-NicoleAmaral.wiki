@@ -11,3 +11,19 @@ Restart Ubuntu Connection
 sudo nmcli con down ens18
 sudo nmcli con up ens18
 ````
+
+## How to Install OpenSSH
+````
+# open PS as admin
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+
+````
+
+# SSHing in
+
+````
+ssh <username>@<domain>@<host>
+# ex. nicole.amaral-adm@nicole.local@mgmt01-nicole
+````
