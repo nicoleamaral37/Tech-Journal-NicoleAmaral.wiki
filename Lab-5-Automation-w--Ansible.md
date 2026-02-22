@@ -27,3 +27,8 @@ Set-Service -Name sshd -StartupType 'Automatic'
 ssh <username>@<domain>@<host>
 # ex. nicole.amaral-adm@nicole.local@mgmt01-nicole
 ````
+
+## Flush DNS Cache on Ubuntu
+````
+sudo resolvectl flush-caches
+````
