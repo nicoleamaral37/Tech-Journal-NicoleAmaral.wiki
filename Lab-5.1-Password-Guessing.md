@@ -6,7 +6,7 @@ Grab all words on the specified page that begin with a capital letter, then stor
 cewl -d 3 http://10.0.5.21/bios/bilbo | grep -E '^[A-Z]' > passwords.txt
 ````
 ## rsmangler
-** Uses a small wordlist (we used max 5 words) to generate common password patterns, things like l33t speak, caps, and years. **
+**Uses a small wordlist (we used max 5 words) to generate common password patterns, things like l33t speak, caps, and years.**
 
 Take passwords, and mangle them with a minimum of 9 letters, max of 12.
 ````
