@@ -32,5 +32,5 @@ Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=nicole,DC=local" -Confirm:$
 ## Search for Event Logs in Powershell
 
 ````
-Get-WinEvent -FilterHashtable @{LogName='System';ProviderName='Application Management Group Policy'} | Where-Object {$_.Message -like "*install*" -and $_.Message -like "*PuTTY*"}
+Get-WinEvent -FilterHashtable @{LogName='System';ProviderName='Application Management Group Policy';Level=4} | Where-Object {$_.Message -like "*install*" -and $_.Message -like "*PuTTY*"}
 ````
