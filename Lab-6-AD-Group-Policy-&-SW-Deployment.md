@@ -1,3 +1,4 @@
+## AD PS Commands
 Make an OU in the domain root
 ````
 New-ADOrganizationalUnit "Software Deploy"
@@ -18,12 +19,18 @@ Move Computers
 Move-ADObject -Identity "CN=PC001,CN=Computers,DC=nicole,DC=local" -TargetPath "OU=NewOU,DC=nicole,DC=local"
 ````
 
-Remove protection from accidental deletion
+Remove protection from accidental deletion (Because I accidentally set it)
 ````
 Set-ADOrganizationalUnit -Identity "OU=Test OU,DC=nicole,DC=local" -ProtectedFromAccidentalDeletion $false
 ````
 
-delete
+Delete an OU
 ````
 Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=nicole,DC=local" -Confirm:$false
+````
+
+## Search for Event Logs in Powershell
+
+````
+Get-WinEvent -FilterHashtable @{LogName='System';ProviderName='Application Management Group Policy'} | Where-Object {$_.Message -like "*install*" -and $_.Message -like "*PuTTY*"}
 ````
