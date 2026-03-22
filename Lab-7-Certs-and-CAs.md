@@ -1,3 +1,5 @@
+## Installing RSAT for CA
+Add Roles and Features > Click Next until you reach Features > Expand Remote Server Administration Tools > Expand Role Administration Tools > Select Active Directory Certificate Services Tools > Click Next > Install
 
 
 ## Need to redirect CA from local to ad01
