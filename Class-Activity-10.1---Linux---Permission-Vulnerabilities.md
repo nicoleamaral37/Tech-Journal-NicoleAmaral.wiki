@@ -1,3 +1,22 @@
+## Changing Perms
+
+To make it world writable
+````
+sudo chmod o+w <Filename>
+````
+
+Set suid bit
+````
+sudo chmod u+s <filename>
+````
+
+Change file user/group ownership (root as ex)
+````
+sudo chown root:root <filename>
+````
+
+
+
 ## how to search for all suid on system
 
 ````
