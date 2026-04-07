@@ -46,3 +46,7 @@ python -c 'import pty; pty.spawn("/bin/bash")'
 # or
 python3 -c 'import pty; pty.spawn("/bin/bash")' 
 ````
+
+## Reflection
+
+Worlds easier than doing it manually
