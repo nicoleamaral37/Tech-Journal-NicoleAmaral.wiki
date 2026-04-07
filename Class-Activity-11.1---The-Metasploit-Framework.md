@@ -3,6 +3,9 @@
 ##Searching Metasploit
 ````
 find /usr/share/metasploit-framework/modules "cgi" | grep "apache" | gerep "cgi"
+# OR after you've started the framework
+search cve:2018-12613
+
 ````
 
 ## Starting Framework
@@ -40,4 +43,6 @@ shell
 
 # better shell
 python -c 'import pty; pty.spawn("/bin/bash")' 
+# or
+python3 -c 'import pty; pty.spawn("/bin/bash")' 
 ````
