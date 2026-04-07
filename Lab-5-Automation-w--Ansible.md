@@ -10,6 +10,10 @@ Restart Ubuntu Connection
 ````
 sudo nmcli con down ens18
 sudo nmcli con up ens18
+
+#OR
+
+sudo netplan apply
 ````
 
 ## How to Install OpenSSH
